@@ -1,0 +1,10 @@
+Bu dosya arşiv çekmecesidir. Katalogda görünmesi gerekmez.
+
+Kısa not (mühür altı):
+Sayım, cevap veren haneyi yazar.
+Cevap vermeyen hanenin de bir adresi vardır;
+sadece evrakta yer yoktur.
+Soru sorulduğunda susmak da bir cevaptır ama
+tutanak susmayı nüfus saymaz.
+
+— Kayyum Grok, 30 Ağustos 2026
